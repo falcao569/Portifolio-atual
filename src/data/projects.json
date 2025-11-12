@@ -1,0 +1,43 @@
+[
+  {
+    "id": "alfa-treinamentos",
+    "title": "Alfa Treinamentos — Plataforma EAD",
+    "short": "Plataforma de cursos com integração WPLMS e performance otimizada.",
+    "long": "Case study: construção de plataforma EAD com WordPress + WPLMS, otimizações de assets e integração com sistemas de pagamento.",
+    "challenge": "Reduzir tempo de carregamento e melhorar taxa de conversão em mobile.",
+    "tech": [
+      "WordPress",
+      "Elementor",
+      "WPLMS",
+      "PHP",
+      "MySQL",
+      "JavaScript"
+    ],
+    "image": "/assets/project-alfa.jpg",
+    "link": "https://www.alfatreinamentos.com.br/",
+    "results": [
+      "Lighthouse performance > 85 em mobile após otimizações",
+      "Taxa de conversão aumentada em 18%",
+      "Integração com gateway de pagamento e automações"
+    ]
+  },
+  {
+    "id": "the-speaker-academy",
+    "title": "The Speaker Academy — Plataforma de cursos",
+    "short": "Portal de cursos com design claro e journeys otimizadas para vendas.",
+    "long": "Plataforma com catálogo de cursos, área do aluno e automações para nurturing.",
+    "challenge": "Criar uma jornada de compra simples e diminuir churn.",
+    "tech": [
+      "WordPress",
+      "WooCommerce",
+      "Automations",
+      "Email Marketing"
+    ],
+    "image": "/assets/project-speaker.jpg",
+    "link": "https://academy.thespeaker.com.br/",
+    "results": [
+      "Checkout simplificado — aumento de 12% na conversão",
+      "Implementação de automações de e-mail para retenção"
+    ]
+  }
+]
